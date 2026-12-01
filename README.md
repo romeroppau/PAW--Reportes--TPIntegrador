@@ -110,3 +110,17 @@ Tiene que devolver `{"estado":"funciona","modulo":"Reportes"}`.
 ## No incluido
 
 - **Aviso de recompra de alimento** y **productos recomendados según la mascota**: estaban en la idea inicial del motor, pero no se implementaron en esta entrega.
+
+## Uso de inteligencia artificial
+
+Usamos **Claude Code** (de Anthropic), con el modelo **Claude Opus 5.5**, como asistente de programación.
+
+**Para qué la usamos:** para escribir y revisar código, pruebas (PHPUnit, la integración del Gateway y Playwright) y documentación (contratos de la API, README y DECISIONES.md).
+
+**Qué decidimos nosotros:** qué hace el sistema y cómo tiene que funcionar. Las reglas quedaron escritas en [DECISIONES.md](https://github.com/romeroppau/PAW--ApiGateway--TPIntegrador/blob/main/DECISIONES.md).
+
+**Cómo lo revisamos:** nada entró a `dev` sin las pruebas unitarias, la integración completa del Gateway y las pruebas de Playwright en verde en GitHub Actions. Además, probamos las pantallas a mano antes de mergear.
+
+**Cómo se ve en el historial:** cada commit hecho con ayuda de la IA termina con la línea `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`. Para listarlos: `git log --grep="Co-Authored-By: Claude"`.
+
+**En este repo** la usamos desde el 23/11/2026, en el formato de fecha de los avisos del motor.
